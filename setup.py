@@ -204,10 +204,7 @@ backend_entry_points = ["fake = torchcomms._comms"] + [
 setup(
     name="torchcomms",
     version=get_version(),
-    packages=find_packages(
-        "comms",
-        exclude=["*.tests", "*.tests.*"],
-    ),
+    packages=find_packages("comms"),
     package_dir={"": "comms"},
     package_data={
         "torchcomms.triton.fb": ["*.bc"],
