@@ -16,7 +16,7 @@ from torchcomms.tests.helpers.py.cuda_graph_test_helpers import (
     skip_unless_ncclx,
 )
 from torchcomms.tests.helpers.py.fatal_state_test_helpers import FatalStateTestMixin
-from torchcomms.tests.integration.py.TorchCommTestHelpers import get_rank_and_size
+from torchcomms.tests.integration.helpers.TorchCommTestHelpers import get_rank_and_size
 
 
 # ---------------------------------------------------------------------------

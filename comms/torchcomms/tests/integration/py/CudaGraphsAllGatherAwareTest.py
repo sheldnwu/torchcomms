@@ -29,7 +29,7 @@ from torchcomms.tests.helpers.py.cuda_graph_test_helpers import (
     GraphTestBuilder,
     skip_unless_ncclx,
 )
-from torchcomms.tests.integration.py.TorchCommTestHelpers import get_rank_and_size
+from torchcomms.tests.integration.helpers.TorchCommTestHelpers import get_rank_and_size
 
 
 class TestAllGatherCudaGraphAware(CudaGraphTestBase):

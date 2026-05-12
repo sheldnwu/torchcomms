@@ -12,4 +12,4 @@ line-length = 88
 # Match internal fbcode settings
 
 [tool.pytest.ini_options]
-addopts = "--import-mode=importlib"
+addopts = "--import-mode=append"
